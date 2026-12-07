@@ -1,0 +1,55 @@
+.all{
+    display:flex;
+    margin-left: 50px;
+    margin-top: 250px;
+    gap: 2em;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.free {
+    background-color: navy;
+    height: 300px;
+    width: 175px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    text-align: left;
+    padding: 30px;
+    font-size: small;
+    color: white;
+    border-radius: 10px;
+}
+.pro{
+    background-color: navy;
+    height: 300px;
+    width: 175px;
+    text-align: left;
+    padding: 30px;
+    font-size: small;
+    color: white;
+    border-radius: 10px;
+}
+.desc {
+    color: grey;
+    font-size: small;
+}
+.btn1{
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+    color: black;
+    font-size: large;
+    width: 75%;
+    height: 27px;
+    font-size: 1em;
+}
+.btn2{
+    border: none;
+    border-radius: 15px;
+    background-color: white;
+    color: black;
+    font-size: large;
+    width: 75%;
+    height: 27px;
+    font-size: 1em;
+}
+

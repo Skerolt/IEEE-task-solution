@@ -1,0 +1,74 @@
+.header {
+    font-size: medium;
+}
+.sedans {
+    background-color: orange;
+    height: 300px;
+    width: 300px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    font-size: small;
+}
+.suvs {
+    background-color:turquoise;
+    height: 300px;
+    width: 300px;
+    text-align: center;
+    padding: 10px;
+    font-size: small;
+}
+.luxury {
+    background-color: green;
+    height: 300px;
+    width: 300px;
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+    text-align: center;
+    padding: 10px;
+    font-size: small; 
+}
+
+.all {
+    color: white;
+    display: flex;
+    margin-left: 250px;
+    margin-top: 250px;
+    flex-wrap: wrap;
+    align-content: flex-start;
+}
+
+.btn1 {
+    border: none;
+    border-radius: 10px;
+    width: 50%;
+    height: 25px;
+}
+.btn1:hover {
+    background-color: white;
+    color: blue;
+    cursor: pointer;
+}
+.btn2 {
+    border: none;
+    border-radius: 10px;
+    width: 50%;
+    height: 25px;
+}
+.btn2:hover {
+    background-color: white;
+    color: blue;
+    cursor: pointer;
+}
+.btn3 {
+    border: none;
+    border-radius: 10px;
+    width: 50%;
+    height: 25px;
+}
+.btn3:hover {
+    background-color: white;
+    color: blue;
+    cursor: pointer;
+}
